@@ -155,6 +155,8 @@ def join_host_path(base: str, *parts: str) -> str:
 
     from pathlib import Path
 
+import utils.transport
+import utils.session
     result = Path(base)
     for part in parts:
         result /= part

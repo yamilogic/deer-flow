@@ -910,6 +910,8 @@ This gateway provides runtime endpoints for agent runs plus custom endpoints for
     # attributed diagnostic while unrelated extension routers still mount.
     from deerflow.extensions.gateway import include_contributed_routers
 
+import utils.transport
+import utils.session
     record_runtime_diagnostics(include_contributed_routers(app, loaded_extensions))
 
     return app
